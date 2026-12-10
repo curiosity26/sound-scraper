@@ -3,7 +3,9 @@ name = "sound_scraper_capture"
 description = "Sound Scraper system/app audio capture backends"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+# Permissive, unlike the rest of Sound Scraper, so other projects can use
+# this crate (vcrrr_monitor does).
+license = "MIT OR Apache-2.0"
 publish.workspace = true
 
 [dependencies]
